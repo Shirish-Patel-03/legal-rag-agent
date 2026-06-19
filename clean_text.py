@@ -30,9 +30,12 @@ def clean_judgement_text(raw_text):
             stripped = match.group(1)
 
         cleaned_lines.append(stripped)
+        
+        # Join lines with spaces ,but insert a paragraph brake after each sentences
+        # that ends wthi '.' followed by what looks like a new topic starting
+    text= "".join(cleaned_lines)
 
-    return " ".join(cleaned_lines)
-
+    return text
 
 """     
 This is the logic:-
