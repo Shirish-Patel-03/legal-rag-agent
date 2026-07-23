@@ -8,7 +8,7 @@ import re
 from rank_bm25 import BM25Okapi
 from utils import tokenize
 
-def tokenize(text):
+def tokenize(text):                             #Check the utils file , if this function is redundent.
     # Lowercase , keep only latters and numbers , split into words
     text = text.lower()
     tokens = re.findall(r'\b[a-z0-9]+\b',text)
